@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07111f" />
+    <meta name="description" content="《奥德赛》韩漫扩展版第一章审阅稿：木马与归途。" />
+    <title>《奥德赛》韩漫扩展版 · 第一章审阅</title>
+    <style>
+      :root {
+        --night: #07111f;
+        --deep: #0b192a;
+        --ice: #87c9eb;
+        --gold: #efc35a;
+        --ink: #f2eadb;
+        --muted: #aebccc;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; background: var(--night); }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: radial-gradient(circle at 50% -10%, rgba(57,119,156,.22), transparent 34rem), var(--night);
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      }
+      a { color: inherit; }
+      .hero {
+        position: relative;
+        min-height: 610px;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        border-bottom: 1px solid rgba(135,201,235,.2);
+        background: linear-gradient(180deg, rgba(7,17,31,.16), rgba(7,17,31,.94)), url("./odyssey-ch01-contact.png") center 28% / cover no-repeat;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, rgba(7,17,31,.94), rgba(7,17,31,.58) 56%, rgba(7,17,31,.84));
+      }
+      .hero-inner {
+        position: relative;
+        width: min(1120px, calc(100% - 48px));
+        padding: 112px 0 92px;
+      }
+      .eyebrow, .kicker {
+        margin: 0 0 18px;
+        color: var(--gold);
+        font-size: .78rem;
+        font-weight: 700;
+        letter-spacing: .16em;
+      }
+      h1, h2, p { margin-top: 0; }
+      h1 {
+        max-width: 860px;
+        margin-bottom: 14px;
+        font-family: "Songti SC", "STSong", serif;
+        font-size: clamp(3rem, 7vw, 6.2rem);
+        line-height: 1.02;
+        letter-spacing: -.045em;
+      }
+      .subtitle {
+        margin-bottom: 32px;
+        color: #d3dde5;
+        font-family: "Songti SC", "STSong", serif;
+        font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+      }
+      .chips, .actions, .downloads { display: flex; flex-wrap: wrap; gap: 12px; }
+      .chips { margin-bottom: 38px; }
+      .chips span {
+        padding: 9px 14px;
+        border: 1px solid rgba(135,201,235,.34);
+        border-radius: 999px;
+        color: #c9d9e5;
+        background: rgba(11,25,42,.76);
+        font-size: .88rem;
+      }
+      .button {
+        min-height: 50px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 22px;
+        border-radius: 10px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .primary { color: #152033; background: var(--gold); }
+      .secondary { border: 1px solid rgba(135,201,235,.54); background: rgba(16,35,56,.78); }
+      .overview {
+        width: min(1160px, calc(100% - 48px));
+        margin: 0 auto;
+        padding: 96px 0;
+        display: grid;
+        grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr);
+        align-items: center;
+        gap: 64px;
+      }
+      h2 {
+        margin-bottom: 20px;
+        font-family: "Songti SC", "STSong", serif;
+        font-size: clamp(2rem, 4vw, 3.4rem);
+        line-height: 1.14;
+      }
+      .copy > p:not(.kicker) { color: var(--muted); font-size: 1.04rem; line-height: 1.9; }
+      .downloads a { color: #d9e9f3; text-underline-offset: 5px; }
+      .contact {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(135,201,235,.34);
+        border-radius: 18px;
+        background: var(--deep);
+        box-shadow: 0 24px 70px rgba(0,0,0,.36);
+      }
+      .contact img { width: 100%; height: auto; display: block; }
+      .reader {
+        padding: 88px 24px 116px;
+        border-top: 1px solid rgba(135,201,235,.18);
+        background: #050c16;
+      }
+      .reader-head {
+        width: min(900px,100%);
+        margin: 0 auto 30px;
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .reader-head h2 { margin-bottom: 0; }
+      .reader-head a { padding-bottom: 8px; color: var(--ice); text-decoration: none; }
+      .frame {
+        width: min(900px,100%);
+        margin: 0 auto;
+        overflow: hidden;
+        border: 1px solid rgba(135,201,235,.24);
+        border-radius: 14px;
+        background: var(--night);
+        box-shadow: 0 36px 100px rgba(0,0,0,.5);
+      }
+      .frame img { display: block; width: 100%; height: auto; }
+      footer {
+        min-height: 126px;
+        width: min(1160px, calc(100% - 48px));
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        color: var(--muted);
+        font-size: .88rem;
+      }
+      footer p { margin: 0; }
+      footer a { color: var(--ice); }
+      @media (max-width: 760px) {
+        .hero { min-height: 560px; }
+        .overview { padding: 68px 0; grid-template-columns: 1fr; gap: 38px; }
+        .reader { padding: 64px 12px 84px; }
+        .reader-head, footer { align-items: flex-start; flex-direction: column; }
+        footer { padding: 34px 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow">HOMER'S ODYSSEY · MANHWA EDITION</p>
+          <h1>《奥德赛》韩漫扩展版</h1>
+          <p class="subtitle">第一章审阅稿 · 木马与归途</p>
+          <div class="chips"><span>P03–P06</span><span>纸质版 180 × 270 mm</span><span>手机版 1080 px</span></div>
+          <div class="actions">
+            <a class="button primary" href="#mobile-reader">阅读手机长图</a>
+            <a class="button secondary" href="./odyssey-ch01-sample.pdf" target="_blank" rel="noreferrer">打开纸质版 PDF</a>
+          </div>
+        </div>
+      </section>
+      <section class="overview">
+        <div class="copy">
+          <p class="kicker">CHAPTER PREVIEW</p>
+          <h2>四页，从胜利走向漂泊</h2>
+          <p>从木马计策、特洛伊陷落，到同伴的贪婪与令人忘却归乡的莲果。本样章重新调整了中文对白、旁白节奏、气泡位置与手机阅读体验。</p>
+          <div class="downloads">
+            <a href="./odyssey-ch01-sample.pdf" download>下载 PDF · 18 MB</a>
+            <a href="./odyssey-ch01-mobile-long.png" download>下载手机长图 · 11 MB</a>
+          </div>
+        </div>
+        <a class="contact" href="./odyssey-ch01-contact.png" target="_blank" rel="noreferrer">
+          <img src="./odyssey-ch01-contact.png" width="1050" height="420" alt="《奥德赛》第一章四页纸质版总览" />
+        </a>
+      </section>
+      <section class="reader" id="mobile-reader">
+        <header class="reader-head">
+          <div><p class="kicker">LONG-SCROLL EDITION</p><h2>手机长条版</h2></div>
+          <a href="./odyssey-ch01-mobile-long.png" target="_blank" rel="noreferrer">单独打开原图 ↗</a>
+        </header>
+        <div class="frame">
+          <img src="./odyssey-ch01-mobile-long.png" width="1080" height="8954" alt="《奥德赛》扩展版第一章手机连续长图，共四页" loading="lazy" />
+        </div>
+      </section>
+      <footer>
+        <p>《奥德赛》52 页韩漫扩展版 · 第一章审阅稿</p>
+        <div><a href="./odyssey-ch01-sample.pdf">纸质版 PDF</a> · <a href="./odyssey-ch01-mobile-long.png">手机长图</a></div>
+      </footer>
+    </main>
+  </body>
+</html>
